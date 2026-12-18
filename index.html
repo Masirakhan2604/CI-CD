@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magical Story World | Listen & Learn</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: #fffaf1;
+    color: #383052;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 3px 15px #0000000d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #7546c8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #51436c;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.hero {
+    margin: 35px auto;
+    width: 88%;
+    min-height: 390px;
+    border-radius: 35px;
+    background: linear-gradient(120deg,#f7c8e0,#d8c9ff,#bcecf0);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 45px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero h1 {
+    font-size: clamp(35px,5vw,58px);
+    line-height: 1.15;
+    color: #49316f;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.hero-art {
+    font-size: clamp(100px,15vw,180px);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-15px); }
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: #7546c8;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #5932a4;
+    transform: translateY(-3px);
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 5%;
+}
+
+.feature {
+    background: white;
+    padding: 18px 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #0000000a;
+    font-weight: bold;
+}
+
+section {
+    padding: 45px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 34px;
+    color: #56378d;
+    margin-bottom: 15px;
+}
+
+section p {
+    color: #716783;
+    margin-bottom: 25px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.category {
+    background: white;
+    border: 2px solid #eee5ff;
+    border-radius: 20px;
+    padding: 20px 28px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #eee5ff;
+    color: #56378d;
+    margin-top: 30px;
+}
+
+@media(max-width:650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">📚 Magical Story World</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#categories">Explore</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to a World of Magical Stories! ✨</h1>
+
+        <p>
+            Discover wonderful adventures, meet magical characters
+            and listen to beautiful stories. Every story is a new
+            journey waiting for you!
+        </p>
+
+        <a href="library.html" class="btn">
+            🌈 Explore Stories
+        </a>
+    </div>
+
+    <div class="hero-art">🧚📖</div>
+</div>
+
+<div class="features">
+    <div class="feature">🎧 Listen & Learn</div>
+    <div class="feature">🌟 Fun Stories</div>
+    <div class="feature">🦁 Amazing Adventures</div>
+</div>
+
+<section id="categories">
+    <h2>What Would You Like to Explore? 🌈</h2>
+    <p>Choose your favourite story world!</p>
+
+    <div class="categories">
+        <div class="category">🦁 Animal Stories</div>
+        <div class="category">💖 Moral Stories</div>
+        <div class="category">🧚 Fairy Tales</div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>Stories Make Learning Magical! ✨</h2>
+    <p>
+        Our little story world helps children enjoy stories
+        through listening, imagination and learning.
+    </p>
+</section>
+
+<footer>
+    Made with ❤️ for Little Story Lovers
+    <br><br>
+    © 2026 Magical Story World
+</footer>
+
+</body>
+</html>
